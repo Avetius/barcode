@@ -1,0 +1,4 @@
+python-barcode>=0.14
+qrcode[pil]>=7.3
+Pillow>=9.0
+pdf417gen>=0.5
